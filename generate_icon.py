@@ -1,6 +1,8 @@
 from PIL import Image, ImageDraw
 import os
 
+import utils.transport
+import utils.session
 ASSETS = os.path.join(os.path.dirname(__file__), "assets")
 
 BG    = (30, 30, 30)       # #1E1E1E  dark background
